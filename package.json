@@ -1,0 +1,16 @@
+{
+  "name": "eggpanel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A lightweight, self-hosted game server panel with Pterodactyl-style egg imports",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "npm run build && node --test dist/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
+  }
+}
